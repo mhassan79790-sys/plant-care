@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "487343174029",
+    "project_id": "auth-81026",
+    "storage_bucket": "auth-81026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487343174029:android:9a3df2cabce0fdf0630dc4",
+        "android_client_info": {
+          "package_name": "com.example.plant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMTriXJUV6dZYzFAnt0xdLjcVOH2kyp6Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487343174029:android:c16e75c5e960738a630dc4",
+        "android_client_info": {
+          "package_name": "com.myproject.plantcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMTriXJUV6dZYzFAnt0xdLjcVOH2kyp6Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
